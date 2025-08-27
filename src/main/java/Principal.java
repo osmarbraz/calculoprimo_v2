@@ -15,7 +15,7 @@ public class Principal {
 //        long fim = leitor.nextInt();
 
         long inicio = 10;  // Valor inicial do intervalo
-        long fim = 500000000;     // Valor final do intervalo
+        long fim = 500000000;     // 500 milhões. Valor final do intervalo
 
         System.out.println("Números primos do intervalo " + inicio + " e " + fim + ":");
 
